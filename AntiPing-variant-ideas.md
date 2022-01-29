@@ -1,3 +1,7 @@
+## Proposal by myself eheh
+treat tees that did not alter their input (except maybe shifting aim) for a certain amout of time as frozen tees. I think that could make a huge difference with the only cost being introducing another layer of uncertainty.
+That could even make it viable in ddrace to some degree and I think the threshold can be relatively low.
+
 ## Proposal by trml
 a nice way to handle it would have been to keep predicting the players, but don't predict the input (when they change too often), but that unfortunately makes players move a bit jittery every time a snapshot correction comes. perhaps there would some way to work around that with some kind of smoothing between snapshots though
 (or, maybe not, since zero input would predict gores players as falling down instead of keeping themselves in the air with the hook)
